@@ -1,0 +1,42 @@
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Backend (Maven)
+backend/target/
+backend/.mvn/
+backend/mvnw
+backend/mvnw.cmd
+backend/*.log
+
+# Android
+frontend-mobile/.gradle/
+frontend-mobile/build/
+frontend-mobile/app/build/
+frontend-mobile/local.properties
+frontend-mobile/.idea/
+frontend-mobile/*.iml
+frontend-mobile/gradle/wrapper/
+frontend-mobile/gradlew
+frontend-mobile/gradlew.bat
+frontend-mobile/app/release/
+frontend-mobile/captures/
+frontend-mobile/.externalNativeBuild/
+frontend-mobile/.cxx/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Documentation (as requested)
+*.md
+ARCHITECTURE.md
+FINAL_REPORT.md
+PROJECT_STRUCTURE.md
+QUICK_REFERENCE.md
+README.md
+SETUP_CHECKLIST.md
+SUMMARY.md
+TESTING_GUIDE.md
+TROUBLESHOOTING.md
